@@ -9,7 +9,7 @@ pipeline {
     stages {
 tools {
     jdk 'JDK21'
-    maven 'MAVEN3'
+    maven 'MAVEN'
 }
        stage('Verify Tools') {
     steps {
