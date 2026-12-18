@@ -3,7 +3,7 @@
 <suite name="Suite" parallel="classes" thread-count="3">
 
 <listeners>
-    <listener class-name="Utils.TestListener"/>
+    <listener class-name="Listener.TestListener"/>
 </listeners>
 
     <test name="Chrome">
