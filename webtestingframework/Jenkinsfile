@@ -2,15 +2,16 @@ pipeline {
 
     agent any
 
+tools {
+    jdk 'JDK21'
+    maven 'MAVEN'
+}
     options {
         timestamps()
     }
 
     stages {
-tools {
-    jdk 'JDK21'
-    maven 'MAVEN'
-}
+
        stage('Verify Tools') {
     steps {
         bat 'echo JAVA_HOME=%JAVA_HOME%'
