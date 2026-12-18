@@ -50,7 +50,6 @@
     <groupId>org.testng</groupId>
     <artifactId>testng</artifactId>
     <version>7.10.2</version>
-    <scope>test</scope>
 </dependency>
 
 <dependency>
@@ -65,11 +64,6 @@
         <version>5.9.2</version>
     </dependency>
 
-  	<dependency>
-  		<groupId>io.github.testframework.com</groupId>
-  		<artifactId>com.testframework</artifactId>
-  		<version>0.0.1-SNAPSHOT</version>
-  	</dependency>
   </dependencies>
 
   <build>
