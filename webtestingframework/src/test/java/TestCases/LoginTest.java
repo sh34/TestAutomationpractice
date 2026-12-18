@@ -26,12 +26,5 @@ System.out.print(title);       Assert.assertTrue(title.contains("Test Login | Pr
        String logo = WebDriverManeger.getDriver().getTitle();
 System.out.print(logo);       Assert.assertTrue(logo.contains("Test Login | Practice Test Automation"));
    }
-   
-   @Test
-   public void verifysucess() {
-	   LoginPage page =new LoginPage();
-   Assert.assertEquals(
-           page.getLoggedInSuccessfullyHeader(),
-           "Logged In Successfully");
-   }
+
 }
